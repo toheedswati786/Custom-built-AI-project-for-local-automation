@@ -138,7 +138,7 @@ def run_agent(user_input: str, planner, validator, executor, memory, max_iterati
 def main():
     parser = argparse.ArgumentParser(description="Advanced Hierarchical AI Agent")
     parser.add_argument("prompt", nargs="?", help="Start a complex workflow")
-    parser.add_argument("--model", default="llama3", help="Ollama model")
+    parser.add_argument("--model", default="tinyllama", help="Ollama model (Recommended: tinyllama for low resources, phi3 for balance)")
     args = parser.parse_args()
 
     client = OllamaClient(model=args.model)
