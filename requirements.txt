@@ -1,0 +1,8 @@
+# Local AI Agent Requirements
+ollama
+playwright
+pyautogui
+pydantic
+requests
+python-dotenv
+pytest
